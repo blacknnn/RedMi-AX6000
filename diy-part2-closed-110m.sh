@@ -17,7 +17,7 @@ grep -q "xiaomi_redmi-router-ax6000-110m" target/linux/mediatek/image/filogic.mk
 echo "110m 机型注入完成"
 
 # 修改默认 IP、主机名
-sed -i 's/192.168.1.1/192.168.8.1/g' package/base-files/files/bin/config_generate
+sed -i 's/192.168.1.1/192.168.2.1/g' package/base-files/files/bin/config_generate
 sed -i 's/OpenWrt/Redmi-AX6000/g' package/base-files/files/bin/config_generate
 # 主题：保留默认 Bootstrap 兜底，不再强制替换为 Argon；
 # Vantage 首次开机通过自带的 30_luci-theme-vantage 自动设为默认主题。
